@@ -1,5 +1,13 @@
 # Changes to Stylelint Use Nesting
 
+### 7.0.0
+
+- Updated: peer `stylelint` to `> 18` (breaking)
+- Updated: Node.js to `^22.22.2 || ^24.15.0 || >=26.0.0` (breaking)
+- Updated: use the PostCSS instance from the Stylelint result
+- Updated: tests to use `stylelint-test-rule-node`
+- Updated: dependencies
+
 ### 6.0.2
 
 - Fix false positive with selectors containing `&`

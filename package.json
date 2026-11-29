@@ -1,6 +1,6 @@
 {
   "name": "stylelint-use-nesting",
-  "version": "6.0.2",
+  "version": "7.0.0",
   "description": "Enforce nesting when it is possible in CSS",
   "author": "Jonathan Neal <jonathantneal@hotmail.com>",
   "license": "CC0-1.0",
@@ -15,27 +15,23 @@
   ],
   "scripts": {
     "prepublishOnly": "npm test",
-    "test": "npm run test:js && npm run test:tape",
-    "test:js": "eslint index.mjs lib/*.mjs --cache --ignore-path .gitignore --quiet",
-    "test:tape": "node tests/can-rules-be-rewritten-with-nesting.test.mjs && stylelint-tape --cwd ./ --plugin index.mjs"
+    "test": "npm run test:js && node --test",
+    "test:js": "eslint index.mjs lib/*.mjs --cache --quiet"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "dependencies": {
-    "postcss-selector-parser": "^7.1.1"
+    "postcss-selector-parser": "^7.2.1"
   },
   "devDependencies": {
-    "eslint": "^8.35.0",
-    "eslint-config-dev": "^3.1.0",
-    "stylelint": "^16.9.0",
-    "stylelint-tape": "^5.1.0"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "stylelint": "^18.0.0",
+    "stylelint-test-rule-node": "^2.0.0"
   },
   "peerDependencies": {
-    "stylelint": ">= 16.9.0"
-  },
-  "eslintConfig": {
-    "extends": "dev"
+    "stylelint": "> 18"
   },
   "keywords": [
     "stylelint",
