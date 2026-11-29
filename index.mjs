@@ -82,7 +82,7 @@ const ruleFunction = (action, opts) => {
 								() => {
 									isProcessing = true;
 
-									fixNestingAtRule(rule, prev, opts);
+									fixNestingAtRule(rule, prev, opts, result.stylelint.postcss);
 								}
 							);
 
@@ -97,7 +97,7 @@ const ruleFunction = (action, opts) => {
 								() => {
 									isProcessing = true;
 
-									fixNestingAtRule(prev, rule, opts);
+									fixNestingAtRule(prev, rule, opts, result.stylelint.postcss);
 								}
 							);
 
